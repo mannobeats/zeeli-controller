@@ -29,12 +29,12 @@
     "vitest": "^5.0.5"
   },
   "dependencies": {
-    "@tabler/icons-react": "^3.49.0",
-    "@tanstack/react-query": "^5.104.5",
+    "@tabler/icons-react": "^3.55.0",
+    "@tanstack/react-query": "^5.108.6",
     "@xyflow/react": "^12.12.0",
     "@zeeli/router-api": "workspace:*",
     "cmdk": "^1.1.1",
-    "radix-ui": "^1.8.1",
+    "radix-ui": "^1.8.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "uqr": "^0.1.3"
